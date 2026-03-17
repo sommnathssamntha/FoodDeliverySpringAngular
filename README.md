@@ -18,11 +18,20 @@ It is currently **in progress** and will be expanded with additional services.
 
 ## 🚀 Evidence of Progress
 
+### Swagger UI Screenshot
+
+![Swagger UI](images/swagger.png)
+
+### Eureka Dashboard Screenshot
+
+![Eureka Dashboard](images/eureka.png)
+
 ### ✅ Swagger UI (Restaurant Service)
+
 The Restaurant Service exposes REST endpoints documented via Swagger/OpenAPI:
 
-- `POST /restaurant/addRestaurant` → Add a new restaurant  
-- `GET /restaurant/fetchRestaurantById` → Fetch a restaurant by ID  
+- `POST /restaurant/addRestaurant` → Add a new restaurant
+- `GET /restaurant/fetchRestaurantById` → Fetch a restaurant by ID
 - `GET /restaurant/fetchAllRestaurants` → Fetch all restaurants (supports pagination)
 
 ![Swagger UI Screenshot](attachments/f1zxTJMb2xgevZ858L732.png)
@@ -30,6 +39,7 @@ The Restaurant Service exposes REST endpoints documented via Swagger/OpenAPI:
 ---
 
 ### ✅ Eureka Dashboard
+
 The Eureka Server shows the Restaurant Service successfully registered and running:
 
 - Application: **RESTAURANT-SERVICE**
@@ -52,10 +62,10 @@ The Eureka Server shows the Restaurant Service successfully registered and runni
 
 ## 📅 Roadmap
 
-- Add **Order Service** (manages orders)  
-- Add **Customer Service** (manages customers)  
-- Integrate **API Gateway** for routing and centralized entry point  
-- Docker Compose setup for running all services together  
+- Add **Order Service** (manages orders)
+- Add **Customer Service** (manages customers)
+- Integrate **API Gateway** for routing and centralized entry point
+- Docker Compose setup for running all services together
 
 ---
 
@@ -65,3 +75,4 @@ The Eureka Server shows the Restaurant Service successfully registered and runni
    ```bash
    cd eureka-server
    mvn spring-boot:run
+   ```
